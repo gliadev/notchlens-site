@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad — NotchLens</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="en" href="https://gliadev.github.io/notchlens-site/privacy.html">
+  <link rel="alternate" hreflang="es" href="https://gliadev.github.io/notchlens-site/es/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://gliadev.github.io/notchlens-site/privacy.html">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
+    <nav><a href="./">Inicio</a><a class="lang" href="../privacy.html" hreflang="en" lang="en" data-lang="en">EN</a>
+    </nav>
+  </header>
+  <main class="legal">
+    <h1>Política de privacidad</h1>
+    <p class="muted">Última actualización: 8 de diciembre de 2026</p>
+
+    <p>NotchLens es una app de macOS que añade un panel interactivo sobre el notch del MacBook. Está diseñada para funcionar íntegramente en tu Mac.</p>
+
+    <h2>Datos que recogemos</h2>
+    <p>Ninguno. NotchLens no recoge, no guarda en ningún servidor, no vende y no comparte datos personales. No hay cuentas, analíticas, publicidad ni seguimiento.</p>
+
+    <h2>Datos guardados en tu Mac</h2>
+    <ul>
+      <li><strong>Configuración de accesos</strong> (<code>studio.json</code>): las apps, enlaces y carpetas que añades. Se queda dentro del contenedor sandbox de la app en tu Mac.</li>
+      <li><strong>Permisos de acceso a carpetas</strong>: cuando eliges una carpeta o un proyecto, macOS le da a NotchLens un <em>security-scoped bookmark</em> para poder abrirlo más tarde. Puedes retirarlo cuando quieras borrando la entrada de <code>studio.json</code>.</li>
+    </ul>
+
+    <h2>Red</h2>
+    <p>NotchLens no hace conexiones de red propias. Al abrir un enlace desde la isla, se lo pasa a tu navegador por defecto.</p>
+
+    <h2>Funciones futuras</h2>
+    <p>Si una versión futura muestra información de la música que suena, esa información se leerá localmente de Música o Spotify, solo con tu permiso, y nunca saldrá de tu Mac. Esta política se actualizará antes de cualquier cambio en el tratamiento de datos.</p>
+
+    <h2>Contacto</h2>
+    <p>¿Dudas sobre esta política? Abre un issue en <a href="https://github.com/gliadev/notchlens-site/issues">github.com/gliadev/notchlens-site</a>.</p>
+  </main>
+  <footer><p>NotchLens · Diseñada para macOS · Desarrollada por GliaDev</p></footer>
+  <script>
+    document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => localStorage.setItem('lang', a.dataset.lang)));
+  </script>
+</body>
+</html>

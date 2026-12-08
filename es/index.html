@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NotchLens — el notch de tu MacBook, a trabajar</title>
+  <meta name="description" content="NotchLens convierte el notch del MacBook en una lanzadera para desarrolladores: tus proyectos, herramientas y enlaces a un hover. Nativa, con sandbox, para macOS 26.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="en" href="https://gliadev.github.io/notchlens-site/">
+  <link rel="alternate" hreflang="es" href="https://gliadev.github.io/notchlens-site/es/">
+  <link rel="alternate" hreflang="x-default" href="https://gliadev.github.io/notchlens-site/">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
+    <nav>
+      <a href="#features">Funciones</a>
+      <a href="#accent">Color</a>
+      <a href="privacy.html">Privacidad</a>
+    <a class="lang" href="../" hreflang="en" lang="en" data-lang="en">EN</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Para macOS 26 · MacBooks con notch</p>
+      <h1>Tu notch,<br><span class="accent-text">a trabajar.</span></h1>
+      <p class="lede">NotchLens convierte la franja negra de tu MacBook en una lanzadera para desarrolladores. Pasa el ratón por el notch y tendrás a mano tus proyectos, herramientas y enlaces.</p>
+
+      <!-- Demo de la isla: hover (o toque) para desplegar -->
+      <div class="stage" aria-label="Demo interactiva de la isla de NotchLens">
+        <div class="screen-edge"></div>
+        <div class="island" id="island" tabindex="0" aria-expanded="false">
+          <div class="island-content" aria-hidden="true">
+            <div class="card">
+              <p class="card-title"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Lens Island</p>
+              <p class="np-title">No suena nada</p>
+              <p class="muted" id="clock">--:--</p>
+            </div>
+            <div class="card studio">
+              <p class="card-title"><svg viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3Z"/></svg>Lens Studio <span class="spacer"></span><span class="muted">＋ ✎</span></p>
+              <div class="grid">
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m15 12-8.5 8.5a2.1 2.1 0 0 1-3-3L12 9M17.6 15 22 10.6M20.9 11.7l-1.3-1.3a2 2 0 0 1-.6-1.4V7.9l-2.3-2.3a6 6 0 0 0-4.2-1.7H9l1 .9a6.1 6.1 0 0 1 2 4.5V11l2 2h1.2a2 2 0 0 1 1.4.6l1.3 1.3"/></svg>Xcode</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></svg>iTerm</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>WebStorm</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg>GitHub</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m12 3-1.9 5.8L4 10l5 3.6L7.5 20 12 16.4 16.5 20 15 13.6l5-3.6-6.1-1.2Z"/></svg>Claude</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9l-.8-1.2A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>Developer</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m15 12-8.5 8.5a2.1 2.1 0 0 1-3-3L12 9"/><circle cx="17" cy="7" r="4"/></svg>NotchLens</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2Z"/><path d="M14 2v6h6"/></svg>Notes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="hint">↑ Pasa el ratón por el notch</p>
+      </div>
+
+      <p class="cta"><span class="pill">Muy pronto en la Mac App Store</span></p>
+    </section>
+
+    <section id="features" class="features">
+      <article>
+        <h2>Lens Studio</h2>
+        <p>Ocho accesos en una rejilla de 4 × 2: apps, URLs, carpetas y proyectos de Xcode. Añade un proyecto con <kbd>＋</kbd> y se abre en Xcode con un clic.</p>
+      </article>
+      <article>
+        <h2>Configuración en JSON</h2>
+        <p>Todo vive en <code>studio.json</code>. Edítalo con tu editor y la isla lo recarga la próxima vez que se abre. Una errata nunca borra tus accesos.</p>
+      </article>
+      <article>
+        <h2>No estorba</h2>
+        <p>Recogida, la isla mide exactamente lo que el notch: la barra de menús sigue siendo clicable. Sin icono en el Dock ni ventanas que gestionar.</p>
+      </article>
+      <article>
+        <h2>Con sandbox y privada</h2>
+        <p>Hecha para el sandbox de la Mac App Store. Solo abre las carpetas que tú eliges. Sin cuentas, sin analíticas y sin conexiones de red propias.</p>
+      </article>
+      <article>
+        <h2>Native</h2>
+        <p>Swift 6, SwiftUI y AppKit. Sin Electron, sin web views y sin dependencias de terceros.</p>
+      </article>
+      <article>
+        <h2>Próximamente: música</h2>
+        <p>Lens Island mostrará lo que suena en Música y Spotify, con reproducir / pausar / siguiente, usando solo APIs públicas.</p>
+      </article>
+    </section>
+
+    <section id="accent" class="accent-section">
+      <h2>Oscura, con un toque de color</h2>
+      <p>Elige un color de acento en <code>studio.json</code>: un preset, cualquier <code>#RRGGBB</code> o el acento del sistema. Pruébalo:</p>
+      <div class="swatches" role="radiogroup" aria-label="Color de acento">
+        <button data-accent="#8B5CF6" aria-label="violet" aria-checked="true" role="radio"></button>
+        <button data-accent="#6366F1" aria-label="indigo" aria-checked="false" role="radio"></button>
+        <button data-accent="#3B82F6" aria-label="blue" aria-checked="false" role="radio"></button>
+        <button data-accent="#22D3EE" aria-label="cyan" aria-checked="false" role="radio"></button>
+        <button data-accent="#14B8A6" aria-label="teal" aria-checked="false" role="radio"></button>
+        <button data-accent="#22C55E" aria-label="green" aria-checked="false" role="radio"></button>
+        <button data-accent="#F59E0B" aria-label="amber" aria-checked="false" role="radio"></button>
+        <button data-accent="#F97316" aria-label="orange" aria-checked="false" role="radio"></button>
+        <button data-accent="#EC4899" aria-label="pink" aria-checked="false" role="radio"></button>
+        <button data-accent="#EF4444" aria-label="red" aria-checked="false" role="radio"></button>
+      </div>
+      <pre class="json"><code>{
+  "version": 1,
+  "accent": "<span id="accent-name">violet</span>",
+  "items": [ … ]
+}</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>NotchLens · Diseñada para macOS · Desarrollada por GliaDev</p>
+    <p><a href="privacy.html">Política de privacidad</a></p>
+  </footer>
+
+  <script>
+    // Demo de la isla: hover en escritorio, toque en pantallas táctiles.
+    const island = document.getElementById('island');
+    const setOpen = open => {
+      island.classList.toggle('open', open);
+      island.setAttribute('aria-expanded', String(open));
+    };
+    island.addEventListener('mouseenter', () => setOpen(true));
+    island.addEventListener('mouseleave', () => setOpen(false));
+    island.addEventListener('click', () => setOpen(!island.classList.contains('open')));
+    island.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(!island.classList.contains('open')); } });
+
+    const clock = document.getElementById('clock');
+    const tick = () => clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    tick(); setInterval(tick, 30000);
+
+    // Selector de acento.
+    const name = document.getElementById('accent-name');
+    document.querySelectorAll('.swatches button').forEach(btn => {
+      btn.style.background = btn.dataset.accent;
+      btn.addEventListener('click', () => {
+        document.documentElement.style.setProperty('--accent', btn.dataset.accent);
+        document.querySelectorAll('.swatches button').forEach(b => b.setAttribute('aria-checked', String(b === btn)));
+        name.textContent = btn.getAttribute('aria-label');
+        setOpen(true);
+      });
+    });
+  </script>
+  <script>
+    document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => localStorage.setItem('lang', a.dataset.lang)));
+  </script>
+</body>
+</html>

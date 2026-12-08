@@ -8,14 +8,26 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="https://gliadev.github.io/notchlens-site/">
+  <link rel="alternate" hreflang="es" href="https://gliadev.github.io/notchlens-site/es/">
+  <link rel="alternate" hreflang="x-default" href="https://gliadev.github.io/notchlens-site/">
 </head>
 <body>
+  <script>
+    // First visit from a Spanish browser → /es/. An explicit choice (EN/ES link) always wins.
+    (() => {
+      const saved = localStorage.getItem('lang');
+      if (!saved && navigator.language.toLowerCase().startsWith('es')) location.replace('es/');
+      else if (saved === 'es') location.replace('es/');
+    })();
+  </script>
   <header class="topbar">
     <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
     <nav>
       <a href="#features">Features</a>
       <a href="#accent">Accent</a>
       <a href="privacy.html">Privacy</a>
+    <a class="lang" href="es/" hreflang="es" lang="es" data-lang="es">ES</a>
     </nav>
   </header>
 
@@ -138,6 +150,9 @@
         setOpen(true);
       });
     });
+  </script>
+  <script>
+    document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => localStorage.setItem('lang', a.dataset.lang)));
   </script>
 </body>
 </html>
