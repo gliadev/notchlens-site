@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NotchLens — your MacBook notch, put to work</title>
+  <meta name="description" content="NotchLens turns the MacBook notch into a developer launchpad: your projects, tools and links one hover away. Native, sandboxed, built for macOS 26.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#accent">Accent</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">For macOS 26 · MacBooks with a notch</p>
+      <h1>Your notch,<br><span class="accent-text">put to work.</span></h1>
+      <p class="lede">NotchLens turns the black bar at the top of your MacBook into a developer launchpad. Hover the notch and your projects, tools and links are right there.</p>
+
+      <!-- Interactive island demo: hover (or tap) to expand -->
+      <div class="stage" aria-label="Interactive demo of the NotchLens island">
+        <div class="screen-edge"></div>
+        <div class="island" id="island" tabindex="0" aria-expanded="false">
+          <div class="island-content" aria-hidden="true">
+            <div class="card">
+              <p class="card-title"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Lens Island</p>
+              <p class="np-title">Nothing playing</p>
+              <p class="muted" id="clock">--:--</p>
+            </div>
+            <div class="card studio">
+              <p class="card-title"><svg viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3Z"/></svg>Lens Studio <span class="spacer"></span><span class="muted">＋ ✎</span></p>
+              <div class="grid">
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m15 12-8.5 8.5a2.1 2.1 0 0 1-3-3L12 9M17.6 15 22 10.6M20.9 11.7l-1.3-1.3a2 2 0 0 1-.6-1.4V7.9l-2.3-2.3a6 6 0 0 0-4.2-1.7H9l1 .9a6.1 6.1 0 0 1 2 4.5V11l2 2h1.2a2 2 0 0 1 1.4.6l1.3 1.3"/></svg>Xcode</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></svg>iTerm</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>WebStorm</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg>GitHub</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m12 3-1.9 5.8L4 10l5 3.6L7.5 20 12 16.4 16.5 20 15 13.6l5-3.6-6.1-1.2Z"/></svg>Claude</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9l-.8-1.2A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>Developer</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="m15 12-8.5 8.5a2.1 2.1 0 0 1-3-3L12 9"/><circle cx="17" cy="7" r="4"/></svg>NotchLens</span>
+                <span class="tile"><svg viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2Z"/><path d="M14 2v6h6"/></svg>Notes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="hint">↑ Hover the notch</p>
+      </div>
+
+      <p class="cta"><span class="pill">Coming soon to the Mac App Store</span></p>
+    </section>
+
+    <section id="features" class="features">
+      <article>
+        <h2>Lens Studio</h2>
+        <p>Eight shortcuts in a 4 × 2 grid: apps, URLs, folders and Xcode projects. Add a project with <kbd>＋</kbd> and it opens in Xcode with one click.</p>
+      </article>
+      <article>
+        <h2>Plain-JSON config</h2>
+        <p>Everything lives in <code>studio.json</code>. Edit it in your editor; the island reloads the next time it opens. Typos never wipe your shortcuts.</p>
+      </article>
+      <article>
+        <h2>Out of your way</h2>
+        <p>Collapsed, the island is exactly the size of the notch: the menu bar stays clickable. No Dock icon, no windows to manage.</p>
+      </article>
+      <article>
+        <h2>Sandboxed &amp; private</h2>
+        <p>Built for the Mac App Store sandbox. Folders are opened only after you pick them. No accounts, no analytics, no network calls of its own.</p>
+      </article>
+      <article>
+        <h2>Native</h2>
+        <p>Swift 6, SwiftUI and AppKit. No Electron, no web views, no third-party dependencies.</p>
+      </article>
+      <article>
+        <h2>Next: music</h2>
+        <p>Lens Island will show what's playing in Music and Spotify, with play / pause / skip, using public APIs only.</p>
+      </article>
+    </section>
+
+    <section id="accent" class="accent-section">
+      <h2>Dark, with a touch of color</h2>
+      <p>Pick an accent in <code>studio.json</code> — a preset, any <code>#RRGGBB</code>, or your system accent. Try it:</p>
+      <div class="swatches" role="radiogroup" aria-label="Accent color">
+        <button data-accent="#8B5CF6" aria-label="violet" aria-checked="true" role="radio"></button>
+        <button data-accent="#6366F1" aria-label="indigo" aria-checked="false" role="radio"></button>
+        <button data-accent="#3B82F6" aria-label="blue" aria-checked="false" role="radio"></button>
+        <button data-accent="#22D3EE" aria-label="cyan" aria-checked="false" role="radio"></button>
+        <button data-accent="#14B8A6" aria-label="teal" aria-checked="false" role="radio"></button>
+        <button data-accent="#22C55E" aria-label="green" aria-checked="false" role="radio"></button>
+        <button data-accent="#F59E0B" aria-label="amber" aria-checked="false" role="radio"></button>
+        <button data-accent="#F97316" aria-label="orange" aria-checked="false" role="radio"></button>
+        <button data-accent="#EC4899" aria-label="pink" aria-checked="false" role="radio"></button>
+        <button data-accent="#EF4444" aria-label="red" aria-checked="false" role="radio"></button>
+      </div>
+      <pre class="json"><code>{
+  "version": 1,
+  "accent": "<span id="accent-name">violet</span>",
+  "items": [ … ]
+}</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>NotchLens · Designed for macOS · Developed by GliaDev</p>
+    <p><a href="privacy.html">Privacy policy</a></p>
+  </footer>
+
+  <script>
+    // Island demo: hover on desktop, tap on touch screens.
+    const island = document.getElementById('island');
+    const setOpen = open => {
+      island.classList.toggle('open', open);
+      island.setAttribute('aria-expanded', String(open));
+    };
+    island.addEventListener('mouseenter', () => setOpen(true));
+    island.addEventListener('mouseleave', () => setOpen(false));
+    island.addEventListener('click', () => setOpen(!island.classList.contains('open')));
+    island.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(!island.classList.contains('open')); } });
+
+    const clock = document.getElementById('clock');
+    const tick = () => clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    tick(); setInterval(tick, 30000);
+
+    // Accent picker.
+    const name = document.getElementById('accent-name');
+    document.querySelectorAll('.swatches button').forEach(btn => {
+      btn.style.background = btn.dataset.accent;
+      btn.addEventListener('click', () => {
+        document.documentElement.style.setProperty('--accent', btn.dataset.accent);
+        document.querySelectorAll('.swatches button').forEach(b => b.setAttribute('aria-checked', String(b === btn)));
+        name.textContent = btn.getAttribute('aria-label');
+        setOpen(true);
+      });
+    });
+  </script>
+</body>
+</html>
