@@ -4,21 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — NotchLens</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="en" href="https://gliadev.github.io/notchlens-site/privacy.html">
   <link rel="alternate" hreflang="es" href="https://gliadev.github.io/notchlens-site/es/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://gliadev.github.io/notchlens-site/privacy.html">
+  <link rel="canonical" href="https://gliadev.github.io/notchlens-site/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NotchLens">
+  <meta property="og:title" content="NotchLens Privacy Policy">
+  <meta property="og:description" content="NotchLens collects no data: no accounts, no analytics, no network requests of its own.">
+  <meta property="og:url" content="https://gliadev.github.io/notchlens-site/privacy.html">
+  <meta property="og:image" content="https://gliadev.github.io/notchlens-site/assets/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NotchLens: Lens Studio expanded under the MacBook notch">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
-    <nav><a href="./">Home</a><a class="lang" href="es/privacy.html" hreflang="es" lang="es" data-lang="es">ES</a>
+    <a class="brand" href="./"><img src="assets/icon-64.png" width="28" height="28" alt="">NotchLens</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="support.html">Support</a>
+      <a class="lang" href="es/privacy.html" hreflang="es" lang="es" data-lang="es">ES</a>
     </nav>
   </header>
   <main class="legal">
     <h1>Privacy Policy</h1>
-    <p class="muted">Last updated: December 8, 2026</p>
+    <p class="muted">Last updated: December 19, 2026</p>
 
     <p>NotchLens is a macOS app that adds an interactive panel over the MacBook notch. It is designed to work entirely on your Mac.</p>
 
@@ -38,9 +56,12 @@
     <p>If a future version shows music playback information, that information is read locally from Music or Spotify, only with your permission, and never leaves your Mac. This policy will be updated before any change in how data is handled.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy: open an issue at <a href="https://github.com/gliadev/notchlens-site/issues">github.com/gliadev/notchlens-site</a>.</p>
+    <p>Questions about this policy: email <a href="mailto:support@gliadev.dev">support@gliadev.dev</a>, or open an issue at <a href="https://github.com/gliadev/notchlens-site/issues">github.com/gliadev/notchlens-site</a>.</p>
   </main>
-  <footer><p>NotchLens · Designed for macOS · Developed by GliaDev</p></footer>
+  <footer>
+    <p>NotchLens · Designed for macOS · Developed by GliaDev</p>
+    <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+  </footer>
   <script>
     document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => localStorage.setItem('lang', a.dataset.lang)));
   </script>

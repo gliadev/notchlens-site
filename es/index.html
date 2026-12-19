@@ -6,27 +6,43 @@
   <title>NotchLens — el notch de tu MacBook, a trabajar</title>
   <meta name="description" content="NotchLens convierte el notch del MacBook en una lanzadera para desarrolladores: tus proyectos, herramientas y enlaces a un hover. Nativa, con sandbox, para macOS 26.">
   <meta name="theme-color" content="#000000">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/icon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../styles.css">
+  <link rel="canonical" href="https://gliadev.github.io/notchlens-site/es/">
   <link rel="alternate" hreflang="en" href="https://gliadev.github.io/notchlens-site/">
   <link rel="alternate" hreflang="es" href="https://gliadev.github.io/notchlens-site/es/">
   <link rel="alternate" hreflang="x-default" href="https://gliadev.github.io/notchlens-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NotchLens">
+  <meta property="og:title" content="NotchLens — el notch de tu MacBook, a trabajar">
+  <meta property="og:description" content="Pasa el ratón por el notch y tendrás a mano tus proyectos, herramientas y enlaces. Nativa, con sandbox, para macOS 26.">
+  <meta property="og:url" content="https://gliadev.github.io/notchlens-site/es/">
+  <meta property="og:image" content="https://gliadev.github.io/notchlens-site/assets/og-es.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NotchLens: Lens Studio desplegado bajo el notch del MacBook">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
+    <a class="brand" href="./"><img src="../assets/icon-64.png" width="28" height="28" alt="">NotchLens</a>
     <nav>
-      <a href="#features">Funciones</a>
-      <a href="#screenshots">Capturas</a>
-      <a href="#accent">Color</a>
+      <a class="nav-extra" href="#features">Funciones</a>
+      <a class="nav-extra" href="#screenshots">Capturas</a>
+      <a class="nav-extra" href="#accent">Color</a>
+      <a href="support.html">Soporte</a>
       <a href="privacy.html">Privacidad</a>
-    <a class="lang" href="../" hreflang="en" lang="en" data-lang="en">EN</a>
+      <a class="lang" href="../" hreflang="en" lang="en" data-lang="en">EN</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">Para macOS 26 · MacBooks con notch</p>
+      <img class="app-icon" src="../assets/icon-256.png" width="112" height="112" alt="Icono de la app NotchLens">
+      <p class="eyebrow">Para macOS 26 · Con o sin notch</p>
       <h1>Tu notch,<br><span class="accent-text">a trabajar.</span></h1>
       <p class="lede">NotchLens convierte la franja negra de tu MacBook en una lanzadera para desarrolladores. Pasa el ratón por el notch y tendrás a mano tus proyectos, herramientas y enlaces.</p>
 
@@ -35,11 +51,6 @@
         <div class="screen-edge"></div>
         <div class="island" id="island" tabindex="0" aria-expanded="false">
           <div class="island-content" aria-hidden="true">
-            <div class="card">
-              <p class="card-title"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Lens Island</p>
-              <p class="np-title">No suena nada</p>
-              <p class="muted" id="clock">--:--</p>
-            </div>
             <div class="card studio">
               <p class="card-title"><svg viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3Z"/></svg>Lens Studio <span class="spacer"></span><span class="muted">＋ ✎</span></p>
               <div class="grid">
@@ -67,20 +78,24 @@
         <p>Ocho accesos en una rejilla de 4 × 2: apps, URLs, carpetas y proyectos de Xcode. Añade un proyecto con <kbd>＋</kbd> y se abre en Xcode con un clic.</p>
       </article>
       <article>
+        <h2>Organiza sin salir</h2>
+        <p>Clic derecho sobre un acceso para quitarlo, moverlo o copiar su enlace, o simplemente arrástralo a otro hueco. ¿Lo quitaste sin querer? Pulsa <em>Deshacer</em>.</p>
+      </article>
+      <article>
         <h2>Configuración en JSON</h2>
         <p>Todo vive en <code>studio.json</code>. Edítalo con tu editor y la isla lo recarga la próxima vez que se abre. Una errata nunca borra tus accesos.</p>
       </article>
       <article>
         <h2>No estorba</h2>
-        <p>Recogida, la isla mide exactamente lo que el notch: la barra de menús sigue siendo clicable. Sin icono en el Dock ni ventanas que gestionar.</p>
+        <p>Recogida, la isla mide exactamente lo que el notch: la barra de menús sigue siendo clicable. Sin icono en el Dock ni ventanas que gestionar, y si quieres se abre al iniciar sesión.</p>
+      </article>
+      <article>
+        <h2>¿Sin notch? También</h2>
+        <p>En un iMac, un Mac mini o un monitor externo, NotchLens muestra una píldora negra discreta justo debajo de la barra de menús. Pasa el ratón y la isla se despliega igual que en un MacBook.</p>
       </article>
       <article>
         <h2>Con sandbox y privada</h2>
         <p>Hecha para el sandbox de la Mac App Store. Solo abre las carpetas que tú eliges. Sin cuentas, sin analíticas y sin conexiones de red propias.</p>
-      </article>
-      <article>
-        <h2>Organiza sin salir</h2>
-        <p>Clic derecho sobre un acceso para quitarlo, moverlo o copiar su enlace, o simplemente arrástralo a otro hueco. ¿Lo quitaste sin querer? Pulsa <em>Deshacer</em>.</p>
       </article>
       <article>
         <h2>Nativa</h2>
@@ -94,9 +109,9 @@
 
     <section id="screenshots" class="shots">
       <h2>Así se ve de verdad</h2>
-      <figure><img src="../assets/island-violet.png" alt="Lens Studio con el acento violeta" loading="lazy"><figcaption>Lens Studio con el acento violeta</figcaption></figure>
-      <figure><img src="../assets/island-menu.png" alt="Menú contextual: copiar, mover, quitar" loading="lazy"><figcaption>Menú contextual: copiar, mover, quitar</figcaption></figure>
-      <figure><img src="../assets/island-orange.png" alt="La misma isla, en naranja" loading="lazy"><figcaption>La misma isla, en naranja</figcaption></figure>
+      <figure><img src="../assets/shot-1.jpg" width="1600" height="778" alt="Lens Studio desplegado bajo el notch con ocho accesos, acento violeta" loading="lazy"><figcaption>Lens Studio con el acento violeta</figcaption></figure>
+      <figure><img src="../assets/shot-2.jpg" width="1600" height="907" alt="Menú contextual de un acceso: copiar enlace, mover a la izquierda o a la derecha, quitar de Studio" loading="lazy"><figcaption>Clic derecho en un acceso: copiar su enlace, moverlo o quitarlo</figcaption></figure>
+      <figure><img src="../assets/shot-3.jpg" width="1600" height="715" alt="La misma isla con el acento naranja" loading="lazy"><figcaption>La misma isla, en naranja</figcaption></figure>
     </section>
 
     <section id="accent" class="accent-section">
@@ -124,7 +139,7 @@
 
   <footer>
     <p>NotchLens · Diseñada para macOS · Desarrollada por GliaDev</p>
-    <p><a href="privacy.html">Política de privacidad</a></p>
+    <p><a href="support.html">Soporte</a> · <a href="privacy.html">Política de privacidad</a></p>
   </footer>
 
   <script>
@@ -138,10 +153,6 @@
     island.addEventListener('mouseleave', () => setOpen(false));
     island.addEventListener('click', () => setOpen(!island.classList.contains('open')));
     island.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(!island.classList.contains('open')); } });
-
-    const clock = document.getElementById('clock');
-    const tick = () => clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-    tick(); setInterval(tick, 30000);
 
     // Selector de acento.
     const name = document.getElementById('accent-name');

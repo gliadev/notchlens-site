@@ -6,11 +6,25 @@
   <title>NotchLens — your MacBook notch, put to work</title>
   <meta name="description" content="NotchLens turns the MacBook notch into a developer launchpad: your projects, tools and links one hover away. Native, sandboxed, built for macOS 26.">
   <meta name="theme-color" content="#000000">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://gliadev.github.io/notchlens-site/">
   <link rel="alternate" hreflang="en" href="https://gliadev.github.io/notchlens-site/">
   <link rel="alternate" hreflang="es" href="https://gliadev.github.io/notchlens-site/es/">
   <link rel="alternate" hreflang="x-default" href="https://gliadev.github.io/notchlens-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NotchLens">
+  <meta property="og:title" content="NotchLens — your MacBook notch, put to work">
+  <meta property="og:description" content="Hover the notch and your projects, tools and links are right there. Native, sandboxed, built for macOS 26.">
+  <meta property="og:url" content="https://gliadev.github.io/notchlens-site/">
+  <meta property="og:image" content="https://gliadev.github.io/notchlens-site/assets/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NotchLens: Lens Studio expanded under the MacBook notch">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <script>
@@ -22,19 +36,21 @@
     })();
   </script>
   <header class="topbar">
-    <a class="brand" href="./"><span class="brand-dot"></span>NotchLens</a>
+    <a class="brand" href="./"><img src="assets/icon-64.png" width="28" height="28" alt="">NotchLens</a>
     <nav>
-      <a href="#features">Features</a>
-      <a href="#screenshots">Screenshots</a>
-      <a href="#accent">Accent</a>
+      <a class="nav-extra" href="#features">Features</a>
+      <a class="nav-extra" href="#screenshots">Screenshots</a>
+      <a class="nav-extra" href="#accent">Accent</a>
+      <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-    <a class="lang" href="es/" hreflang="es" lang="es" data-lang="es">ES</a>
+      <a class="lang" href="es/" hreflang="es" lang="es" data-lang="es">ES</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">For macOS 26 · MacBooks with a notch</p>
+      <img class="app-icon" src="assets/icon-256.png" width="112" height="112" alt="NotchLens app icon">
+      <p class="eyebrow">For macOS 26 · With or without a notch</p>
       <h1>Your notch,<br><span class="accent-text">put to work.</span></h1>
       <p class="lede">NotchLens turns the black bar at the top of your MacBook into a developer launchpad. Hover the notch and your projects, tools and links are right there.</p>
 
@@ -43,11 +59,6 @@
         <div class="screen-edge"></div>
         <div class="island" id="island" tabindex="0" aria-expanded="false">
           <div class="island-content" aria-hidden="true">
-            <div class="card">
-              <p class="card-title"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Lens Island</p>
-              <p class="np-title">Nothing playing</p>
-              <p class="muted" id="clock">--:--</p>
-            </div>
             <div class="card studio">
               <p class="card-title"><svg viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3Z"/></svg>Lens Studio <span class="spacer"></span><span class="muted">＋ ✎</span></p>
               <div class="grid">
@@ -75,20 +86,24 @@
         <p>Eight shortcuts in a 4 × 2 grid: apps, URLs, folders and Xcode projects. Add a project with <kbd>＋</kbd> and it opens in Xcode with one click.</p>
       </article>
       <article>
+        <h2>Organize in place</h2>
+        <p>Right-click a shortcut to remove it, move it or copy its link — or just drag it to a new slot. Removed one by mistake? Hit <em>Undo</em>.</p>
+      </article>
+      <article>
         <h2>Plain-JSON config</h2>
         <p>Everything lives in <code>studio.json</code>. Edit it in your editor; the island reloads the next time it opens. Typos never wipe your shortcuts.</p>
       </article>
       <article>
         <h2>Out of your way</h2>
-        <p>Collapsed, the island is exactly the size of the notch: the menu bar stays clickable. No Dock icon, no windows to manage.</p>
+        <p>Collapsed, the island is exactly the size of the notch: the menu bar stays clickable. No Dock icon, no windows to manage — and it can open at login.</p>
+      </article>
+      <article>
+        <h2>No notch? No problem</h2>
+        <p>On an iMac, a Mac mini or an external display, NotchLens shows a slim black pill just below the menu bar. Hover it and the island expands, just like on a MacBook.</p>
       </article>
       <article>
         <h2>Sandboxed &amp; private</h2>
         <p>Built for the Mac App Store sandbox. Folders are opened only after you pick them. No accounts, no analytics, no network calls of its own.</p>
-      </article>
-      <article>
-        <h2>Organize in place</h2>
-        <p>Right-click a shortcut to remove it, move it or copy its link — or just drag it to a new slot. Removed one by mistake? Hit <em>Undo</em>.</p>
       </article>
       <article>
         <h2>Native</h2>
@@ -102,9 +117,9 @@
 
     <section id="screenshots" class="shots">
       <h2>The real thing</h2>
-      <figure><img src="assets/island-violet.png" alt="Lens Studio with the violet accent" loading="lazy"><figcaption>Lens Studio with the violet accent</figcaption></figure>
-      <figure><img src="assets/island-menu.png" alt="Right-click menu: copy, move, remove" loading="lazy"><figcaption>Right-click menu: copy, move, remove</figcaption></figure>
-      <figure><img src="assets/island-orange.png" alt="Same island, orange accent" loading="lazy"><figcaption>Same island, orange accent</figcaption></figure>
+      <figure><img src="assets/shot-1.jpg" width="1600" height="778" alt="Lens Studio expanded under the notch with eight shortcuts, violet accent" loading="lazy"><figcaption>Lens Studio with the violet accent</figcaption></figure>
+      <figure><img src="assets/shot-2.jpg" width="1600" height="907" alt="Right-click menu on a shortcut: copy link, move left or right, remove from Studio" loading="lazy"><figcaption>Right-click a shortcut: copy its link, move it, remove it</figcaption></figure>
+      <figure><img src="assets/shot-3.jpg" width="1600" height="715" alt="The same island with the orange accent" loading="lazy"><figcaption>Same island, orange accent</figcaption></figure>
     </section>
 
     <section id="accent" class="accent-section">
@@ -132,7 +147,7 @@
 
   <footer>
     <p>NotchLens · Designed for macOS · Developed by GliaDev</p>
-    <p><a href="privacy.html">Privacy policy</a></p>
+    <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
   </footer>
 
   <script>
@@ -146,10 +161,6 @@
     island.addEventListener('mouseleave', () => setOpen(false));
     island.addEventListener('click', () => setOpen(!island.classList.contains('open')));
     island.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setOpen(!island.classList.contains('open')); } });
-
-    const clock = document.getElementById('clock');
-    const tick = () => clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-    tick(); setInterval(tick, 30000);
 
     // Accent picker.
     const name = document.getElementById('accent-name');
